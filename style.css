@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.conteiner {
+  width: 90%;
+  margin: 0 auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .headerNav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+}
+
+a {
+  color: #000000;
+  text-decoration: none;
+}
+
+button {
+  display: flex;
+  background-color: #0082f4;
+  color: #ffffff;
+  border-radius: 4px;
+  border: none;
+  padding: 10px 20px;
+}
+
+.business {
+  margin-top: 80px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+}
+h5 {
+  display: flex;
+  color: #0080fd;
+}
+
+h1 {
+  display: flex;
+  color: #000000;
+  margin: 10px;
+  line-height: 1.2;
+}
+
+p {
+  display: flex;
+  color: #000000;
+  margin: 10px;
+}
+
+.hederLaf {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  margin: 20px;
+}
+
+.btn1 {
+  display: flex;
+  border-radius: 3px;
+}
+
+.btn2 {
+  display: flex;
+  background-color: white;
+  color: black;
+  border: 1px solid #0082f4;
+  border-radius: 3px;
+}
+.business {
+  display: flex;
+}
+
+.communite {
+  display: flex;
+  margin-top: 80px;
+  gap: 70px;
+}
+
+img {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.lef {
+  display: flex;
+  flex-direction: column;
+  margin-top: 80px;
+}
+
+h5 {
+  display: flex;
+  color: #0080fd;
+}
+
+h1 {
+  display: flex;
+  color: black;
+  margin: 10px;
+}
+p {
+  display: flex;
+  color: #000000;
+}
+
+.btn3 {
+  display: flex;
+  margin: 20px;
+  border-radius: 3px;
+  border: 10px 20px;
+}
+
+.how {
+  display: flex;
+  margin: 80px;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+}
+
+.mk {
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+}
+.how2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.how3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.how4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+
+.mk08{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.our{
+display: flex;
+padding: 80px;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+.our2{
+  display: flex;
+  padding: 50px;
+  justify-content: center;
+  gap: 40px ;
+}
+
+.logo{
+  display: flex;
+  padding: 60px;
+  justify-content: space-between;
+  gap: 40px;
+
+  .jek{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+  }
+
+}
+
